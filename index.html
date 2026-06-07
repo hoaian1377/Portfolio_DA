@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoai An | Data Analyst Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Hoai An, a passionate Data Analyst specializing in Python, SQL, and Data Visualization.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">HA<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="greeting">Hello, I'm</p>
+            <h1 class="name">Lê Hoài Ân</h1>
+            <h2 class="title">Data <span class="highlight">Analyst</span></h2>
+            <p class="bio">
+                Sinh viên Công Nghệ Thông Tin tại ĐH GTVT TP.HCM. Tôi đam mê dữ liệu và mong muốn trở thành một Data
+                Analyst chuyên nghiệp, giúp doanh nghiệp ra quyết định hiệu quả thông qua những insight giá trị.
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary-btn">Xem Dự Án</a>
+                <a href="#contact" class="btn secondary-btn">Liên Hệ Ngay</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/hoaian1377" target="_blank" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/%C3%A2n-ho%C3%A0i-3b2aaa32a/" target="_blank"
+                    aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:hoaianle14102005@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="hero-graphic">
+            <div class="glass-card stat-card card-1">
+                <i class="fas fa-database"></i>
+                <div class="stat-info">
+                    <h3>Data</h3>
+                    <p>Driven</p>
+                </div>
+            </div>
+            <div class="glass-card stat-card card-2">
+                <i class="fas fa-chart-line"></i>
+                <div class="stat-info">
+                    <h3>Insight</h3>
+                    <p>Focused</p>
+                </div>
+            </div>
+            <div class="hero-blob"></div>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section class="about-section" id="about">
+        <div class="section-header">
+            <h2>Về <span class="highlight">Bản Thân</span></h2>
+            <p>Đôi nét về hành trình và định hướng của tôi.</p>
+        </div>
+
+        <div class="glass-card contact-card" style="margin-bottom: 50px;">
+            <div class="contact-info">
+                <h2>Thông Tin <span class="highlight">Cơ Bản</span></h2>
+                <ul class="cv-bullets" style="margin-top: 20px;">
+                    <li><i class="fas fa-user"></i> <strong>Họ và tên:</strong> Lê Hoài Ân</li>
+                    <li><i class="fas fa-birthday-cake"></i> <strong>Ngày sinh:</strong> 14/10/2005</li>
+                    <li><i class="fas fa-graduation-cap"></i> <strong>Trường:</strong> ĐH Giao Thông Vận Tải TP.HCM</li>
+                    <li><i class="fas fa-book"></i> <strong>Ngành học:</strong> Công Nghệ Thông Tin</li>
+                </ul>
+
+                <h3 style="margin-top: 30px; margin-bottom: 15px; font-family: 'Outfit', sans-serif;"><i
+                        class="fas fa-bullseye highlight"></i> Mục tiêu nghề nghiệp</h3>
+                <p>Trong 3–5 năm tới, tôi hướng đến việc phát triển thành Senior Data Analyst, có khả năng xây dựng hệ
+                    thống phân tích dữ liệu toàn diện, hỗ trợ chiến lược phát triển của doanh nghiệp dựa trên dữ liệu
+                    thực tiễn.</p>
+            </div>
+            <div class="contact-info" style="background: rgba(0, 0, 0, 0.4);">
+                <h2>Sở <span class="highlight">Thích</span></h2>
+                <p>Cân bằng giữa vận động, giải trí và nghỉ ngơi giúp tôi luôn tràn đầy năng lượng.</p>
+                <ul class="cv-bullets" style="margin-top: 20px;">
+                    <li><i class="fas fa-volleyball-ball"></i> Chơi bóng chuyền</li>
+                    <li><i class="fas fa-futbol"></i> Chơi bóng đá</li>
+                    <li><i class="fas fa-gamepad"></i> Chơi game giải trí</li>
+                    <li><i class="fas fa-bed"></i> Nghỉ ngơi & tái tạo năng lượng</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+        <div class="section-header">
+            <h2>My <span class="highlight">Toolkit</span> & Skills</h2>
+            <p>Comprehensive skill set covering the entire data lifecycle.</p>
+        </div>
+
+        <div class="skills-container">
+            <!-- Technical Skills -->
+            <div class="skill-category glass-card">
+                <h3><i class="fas fa-laptop-code"></i> Technical & Analysis</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">Python (Pandas, NumPy)</span>
+                    <span class="skill-tag">Excel</span>
+                    <span class="skill-tag">Data Cleaning & Preprocessing</span>
+                    <span class="skill-tag">Exploratory Data Analysis</span>
+                    <span class="skill-tag">Statistical Analysis</span>
+                    <span class="skill-tag">Data Visualization</span>
+                </div>
+            </div>
+
+            <!-- Machine Learning -->
+            <div class="skill-category glass-card">
+                <h3><i class="fas fa-brain"></i> Machine Learning</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Scikit-learn</span>
+                    <span class="skill-tag">Regression & Classification</span>
+                    <span class="skill-tag">Random Forest</span>
+                    <span class="skill-tag">Decision Tree</span>
+                </div>
+            </div>
+
+            <!-- Tools -->
+            <div class="skill-category glass-card">
+                <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Power BI</span>
+                    <span class="skill-tag">Jupyter Notebook</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">SQL Server Management Studio</span>
+                    <span class="skill-tag">MySQL Workbench</span>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skill-category glass-card">
+                <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Problem-Solving</span>
+                    <span class="skill-tag">Critical Thinking</span>
+                    <span class="skill-tag">Communication</span>
+                    <span class="skill-tag">Teamwork & Collaboration</span>
+                    <span class="skill-tag">Adaptability</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section (From CV) -->
+    <section class="projects-section featured-projects" id="projects">
+        <div class="section-header">
+            <h2>Featured <span class="highlight">Case Studies</span></h2>
+            <p>In-depth look at my core data analysis projects.</p>
+        </div>
+
+        <div class="featured-grid">
+            <!-- CV Project 1 -->
+            <div class="cv-project-card glass-card fade-in">
+                <div class="cv-project-header">
+                    <div class="title-wrap">
+                        <h3>E-commerce Rating Analysis</h3>
+                        <span class="role">Data Analyst • 05/2026</span>
+                    </div>
+                    <a href="https://github.com/hoaian1377/E-commerce-Rating-Analysis" target="_blank"
+                        class="github-link"><i class="fab fa-github"></i> View Code</a>
+                </div>
+
+                <div class="cv-project-body">
+                    <ul class="cv-bullets">
+                        <li><i class="fas fa-check-circle"></i> <strong>Data Pipeline:</strong> Cleaned and merged 3
+                            independent raw JSON datasets (Customers, Products, Ratings) into a standardized dataset
+                            containing over 130,000 transaction records.</li>
+                        <li><i class="fas fa-search-chart"></i> <strong>EDA:</strong> Conducted Exploratory Data
+                            Analysis using Python on a 5-year dataset (2018-2022), extracting insights from 678 unique
+                            customers and 691 products to identify top-performing items.</li>
+                        <li><i class="fas fa-chart-bar"></i> <strong>Visualization:</strong> Developed an interactive
+                            Power BI dashboard utilizing DAX measures (DistinctCount, Average) and dynamic slicers,
+                            enabling intuitive tracking of monthly and yearly rating trends.</li>
+                        <li><i class="fas fa-users-cog"></i> <strong>Segmentation:</strong> Investigated the correlation
+                            between product pricing and customer ratings, segmenting users into 4 behavioral groups
+                            based on satisfaction levels.</li>
+                    </ul>
+                    <div class="cv-impact">
+                        <h4><i class="fas fa-bolt highlight"></i> Impact</h4>
+                        <p>Established an end-to-end data pipeline from raw data to visualization, delivering key
+                            insights such as a >50% positive review rate (4-5 stars), providing actionable intelligence
+                            for future product marketing strategies.</p>
+                    </div>
+                    <div class="project-tech cv-tech">
+                        <span>Python</span><span>Pandas</span><span>Power BI</span><span>DAX</span><span>JSON</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CV Project 2 -->
+            <div class="cv-project-card glass-card fade-in">
+                <div class="cv-project-header">
+                    <div class="title-wrap">
+                        <h3>E-commerce Sales Analysis</h3>
+                        <span class="role">Data Analyst • 05/2026</span>
+                    </div>
+                    <a href="https://github.com/hoaian1377/E-commerce-Sales-Analysis" target="_blank"
+                        class="github-link"><i class="fab fa-github"></i> View Code</a>
+                </div>
+
+                <div class="cv-project-body">
+                    <ul class="cv-bullets">
+                        <li><i class="fas fa-broom"></i> <strong>Data Cleaning:</strong> Cleansed and standardized a
+                            dataset of over 2,000 sales transactions by handling missing values, removing duplicates,
+                            and unifying categorical data formats to ensure data integrity.</li>
+                        <li><i class="fas fa-cogs"></i> <strong>Feature Engineering:</strong> Engineered new features
+                            including actual Revenue (accounting for discount percentages) and temporal attributes
+                            (Month, Quarter) from raw dates to enable deeper time-series analysis.</li>
+                        <li><i class="fas fa-calculator"></i> <strong>KPI Calculation:</strong> Calculated core business
+                            KPIs such as Total Revenue (~99.5B VND), Total Orders (1,950), and Average Order Value (AOV
+                            ~51M VND), providing a high-level performance snapshot.</li>
+                        <li><i class="fas fa-globe-asia"></i> <strong>EDA:</strong> Conducted Exploratory Data Analysis
+                            (EDA) to uncover revenue distribution across 4 geographic regions, 6 product categories, and
+                            tracking monthly growth trends.</li>
+                    </ul>
+                    <div class="cv-impact">
+                        <h4><i class="fas fa-bolt highlight"></i> Impact</h4>
+                        <p>Successfully transformed messy, unstructured raw data into clean, actionable business
+                            metrics, demonstrating strong foundational skills in data preparation and sales analytics.
+                        </p>
+                    </div>
+                    <div class="project-tech cv-tech">
+                        <span>Python</span><span>Data Cleaning</span><span>Feature Engineering</span><span>KPIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="glass-card contact-card">
+            <div class="contact-info">
+                <h2>Cùng Hợp Tác <span class="highlight">Nhé!</span></h2>
+                <p>Tôi luôn sẵn sàng cho các cơ hội công việc mới. Nếu bạn có bất kỳ câu hỏi nào hay muốn trao đổi, đừng
+                    ngần ngại liên hệ với tôi.</p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hoaianle14102005@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Hồ Chí Minh, Việt Nam</span>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <input type="text" placeholder="Tên của bạn" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email của bạn" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Nội dung tin nhắn..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn w-100">Gửi Tin Nhắn</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Lê Hoài Ân. Built with passion & data.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
